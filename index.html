@@ -89,7 +89,13 @@ figure{margin:0;min-width:0}figure img{width:100%;height:100%;object-fit:contain
 .section-heading .section-major{font-size:1em;font-weight:inherit;}
 .section-heading .section-separator{font-size:.66em;font-weight:400;opacity:.45;}
 .section-heading .section-minor{font-size:.67em;font-weight:500;letter-spacing:-.035em;}
-</style></head>
+</style><style id="header-position-fix">
+.book>.page.newpf{padding:10mm 12mm 12mm!important;}
+.book>.page.newpf .title.section-heading{margin:8px 0 10px!important;}
+.book>.page.newpf>.newen{font-size:14px!important;line-height:1.65!important;margin:0 0 12px!important;}
+@media print{.book>.page.newpf{padding:10mm 12mm 12mm!important;}}
+</style>
+</head>
 <body class="">
 <header class="topbar"><div class="brand">CAREER PORTFOLIO / DRAFT 03</div><div class="actions"><button class="btn" id="editBtn">편집 시작</button><button class="btn" id="saveBtn">브라우저에 저장</button><button class="btn primary" id="downloadBtn">수정본 HTML 다운로드</button><button class="btn" onclick="window.print()">제출용 PDF 저장</button></div></header><div class="photo-tools"><span id="photoStatus">사진 클릭 후 Ctrl+V 또는 파일 선택</span><button id="photoUpload">사진 교체</button><button id="photoAdd">사진 추가</button><button id="photoRemove">사진 삭제</button><input accept="image/*" hidden="" id="photoFile" type="file"/></div>
 <div class="hint"><span>페이지를 넘기며 확인하세요. ‘편집 시작’을 누르면 제목과 본문을 직접 수정할 수 있습니다.</span><span>수정 후 HTML 다운로드 → GitHub의 index.html 교체</span></div>
